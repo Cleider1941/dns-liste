@@ -1,6 +1,5 @@
 # Eigene DNS-Sperrliste
 # Eine Domain pro Zeile, Unterdomains sind mit gesperrt
-stg.html-load.com
 connatix.com
 doubleclick.net
 c.amazon-adsystem.com
